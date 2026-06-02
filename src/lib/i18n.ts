@@ -1,0 +1,37 @@
+import type { Lang } from "./phrases";
+
+export const t = {
+  "pt-BR": {
+    motivational: "Motivacional",
+    demotivational: "Desmotivacional",
+    newPhrase: "Nova Frase",
+    placeholder: "Clique em \"Nova Frase\" para começar",
+    clickToSpeak: "Clique na frase para ouvir",
+    statsViewed: "Frases vistas",
+    statsMode: "Modo atual",
+    statsShare: "Compartilhar",
+    shareTweet: "Tweetar frase",
+    shareImage: "Baixar imagem",
+    shareEmpty: "Sorteie uma frase primeiro",
+    never: "—",
+    theme: "Tema",
+    language: "Idioma",
+  },
+  "en-US": {
+    motivational: "Motivational",
+    demotivational: "Demotivational",
+    newPhrase: "New Quote",
+    placeholder: "Click \"New Quote\" to start",
+    clickToSpeak: "Click the quote to hear it",
+    statsViewed: "Quotes viewed",
+    statsMode: "Current mode",
+    statsShare: "Share",
+    shareTweet: "Tweet quote",
+    shareImage: "Download image",
+    shareEmpty: "Pick a quote first",
+    never: "—",
+    footer: "TDE II - Project Management",
+    theme: "Theme",
+    language: "Language",
+  },
+} satisfies Record<Lang, Record<string, string>>;
